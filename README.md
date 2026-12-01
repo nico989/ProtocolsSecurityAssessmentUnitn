@@ -1,6 +1,6 @@
 # Protocols Security Assessment
 
-Repository for the UniTn guest lecture on network protocol security assessment. The presentation covers threat modelling for application-layer protocols, common vulnerability classes, and live exploitation demos. Each lab is fully self-contained with Docker and can be run locally.
+Repository for the UniTn guest lecture on network protocol security assessment. The presentation covers threat modeling for application-layer protocols, common vulnerability classes, and live exploitation demos. Each lab is fully self-contained with Docker and can be run locally.
 
 ---
 
